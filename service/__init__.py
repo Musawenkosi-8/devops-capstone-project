@@ -15,8 +15,7 @@ from service.common import log_handlers
 app = Flask(__name__)
 app.config.from_object(config)
 
-# Initialize security headers and CORS policies
-talisman = Talisman(app, force_https=False)
+talisman = Talisman(app)
 CORS(app)
 
 # Import the routes After the Flask app is created
